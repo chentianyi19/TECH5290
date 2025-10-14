@@ -1,8 +1,8 @@
-title: Just the Docs Template
-description: A starter template for a Jeykll site using the Just the Docs theme!
+title: Cornell ECE 5290
+description: Course website for ECE 5290/7290 & ORIE 5290
 theme: just-the-docs
 
-url: https://chentianyi19.github.io/TECH5290
+url: https://chentianyi19.github.io/chentianyi19
 
-aux_links:
-  Template Repository: https://github.com/just-the-docs/just-the-docs-template
+# aux_links:
+#   Template Repository: https://github.com/just-the-docs/just-the-docs-template
